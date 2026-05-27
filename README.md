@@ -86,10 +86,6 @@ kubectl -n application port-forward svc/mlflow 5000:5000
 
 - http://localhost:5000
 
-## Посилання на Application маніфест
-
-- Репозиторій: https://github.com/Familenko/mlops7
-
 ## Очищення ресурсів, щоб уникнути витрат
 
 ```bash
